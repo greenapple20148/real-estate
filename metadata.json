@@ -1,0 +1,7 @@
+{
+  "name": "EstateAI - Premium Property Search",
+  "description": "A high-end real estate listing platform featuring AI-powered property search, personalized recommendations, and a modern Zillow-inspired interface.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
